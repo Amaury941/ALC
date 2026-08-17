@@ -1,0 +1,9 @@
+{
+  "name": "ALC",
+  "version": "1.0.0",
+  "description": "a clone of x.com",
+  "main": "app.js",
+  "repository": "git@github-ALC:Amaury941/ALC.git",
+  "author": "Amaury <amaurylcjunior@gmail.com>",
+  "license": "MIT"
+}
