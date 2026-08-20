@@ -1,2 +1,6 @@
 /home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/App.java
 /home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/config/Security.java
+/home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/user/User.java
+/home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/user/UserController.java
+/home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/user/UserRepository.java
+/home/amaury/Documentos/jsProjects/ALC/BackEnd/src/main/java/com/ALC/user/UserService.java
