@@ -1,0 +1,6 @@
+com/ALC/user/UserRepository.class
+com/ALC/user/User.class
+com/ALC/user/UserService.class
+com/ALC/App.class
+com/ALC/config/Security.class
+com/ALC/user/UserController.class
