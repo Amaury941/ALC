@@ -25,10 +25,4 @@ public class App {
         System.out.println("Hello World!");
         SpringApplication.run(App.class, args);
     }
-
-    @Bean
-    public org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder passwordEncoder() {
-        return new org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder();
-    }
-
 }

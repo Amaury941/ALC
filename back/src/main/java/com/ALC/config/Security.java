@@ -23,6 +23,11 @@ public class Security {
         return http.build();
     }
 
+    @Bean
+    public org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder passwordEncoder() {
+        return new org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder();
+    }
+
 }
 /*
 # crsf
