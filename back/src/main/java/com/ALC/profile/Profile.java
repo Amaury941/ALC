@@ -16,8 +16,8 @@ import lombok.Setter;
 @Table
 public class Profile {
     @Id
-    private String name;
     private String tag;
+    private String name;
     private String Bio;
     private LocalDate birthDate;
     private String location;
